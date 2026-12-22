@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kairo-komplex.github.io/kairo-komplex-website/sitemap.xml
