@@ -14,7 +14,7 @@ Then visit <http://localhost:8000>.
 
 ## Deploy
 
-The included GitHub Actions workflow deploys the site to GitHub Pages when changes are pushed to `main`. Enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository if Pages is not already enabled.
+The included GitHub Actions workflow deploys the site to GitHub Pages when changes are pushed to `main` and attempts to enable Pages automatically. If that is blocked by repository or organization settings, select **Settings → Pages → Build and deployment → GitHub Actions** once.
 
 The canonical URL, sitemap, and robots directives use:
 `https://kairo-komplex.github.io/kairo-komplex-website/`
