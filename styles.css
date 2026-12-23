@@ -33,7 +33,7 @@ nav a:hover, .header-link:hover, .text-link:hover { color: var(--gold); }
 .header-link span, .text-link span { color: var(--gold); }
 .hero { position: relative; min-height: 710px; padding: 105px 10% 75px; overflow: hidden; display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; background: radial-gradient(ellipse at 78% 48%, #f1e3c3 0, transparent 38%), radial-gradient(ellipse at 15% 15%, #fff 0, transparent 55%); }
 .hero::before { content: ""; position: absolute; width: 720px; height: 720px; top: -310px; right: 3%; border: 1px solid #b28a4320; border-radius: 50%; pointer-events: none; }
-.hero::after { position: absolute; top: 18%; left: 51%; color: #b28a43; content: "✧"; font-family: var(--serif); font-size: 30px; opacity: .6; text-shadow: 0 0 18px #b28a4370; pointer-events: none; }
+.hero::after { position: absolute; top: 21%; left: 51%; width: 10px; height: 10px; border: 1px solid #b28a43; content: ""; opacity: .7; transform: rotate(45deg); box-shadow: 0 0 18px #b28a4370; pointer-events: none; }
 .hero-copy { position: relative; z-index: 2; max-width: 650px; }
 .eyebrow, .section-kicker, .art-label, .art-index, .hero-footer, .tool-strip, .platform-card > span:first-child, .collective-banner, .site-footer small { font-family: var(--mono); text-transform: uppercase; letter-spacing: .1em; }
 .eyebrow { color: #655b4f; font-size: 10px; }
@@ -85,7 +85,13 @@ h2 { margin: 0; font-size: clamp(42px, 5vw, 65px); line-height: 1.05; }
 .sound-heading > p { max-width: 320px; margin: 0 0 7px; color: #514631; font-size: 13px; line-height: 1.8; }
 .genre-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin: 52px 0 69px; }
 .genre { padding: 11px 15px; border: 1px solid #76633e80; border-radius: 2px; color: #403728; font-family: var(--mono); font-size: 9px; letter-spacing: .04em; }
-.genre-featured { border-color: var(--paper); background: var(--paper); color: var(--gold-light); }
+.genre-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 35px; }
+.genre-filter { min-height: 36px; padding: 0 14px; border: 1px solid #76633e80; border-radius: 2px; background: transparent; color: #403728; font: 10px var(--mono); cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.genre-filter:hover, .genre-filter:focus-visible { border-color: var(--paper); }
+.genre-filter.is-active { border-color: var(--paper); background: var(--paper); color: var(--gold-light); }
+.genre-filter:focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
+.genre[hidden] { display: none; }
+.genre-count { margin: -50px 0 65px; color: #514631; font: 9px var(--mono); }
 .commission-card { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 22px 10%; padding: 38px 40px; background: #2b241b; color: #fffdf8; }
 .commission-card .eyebrow { color: var(--gold-light); font-size: 8px; }
 .commission-card h3 { margin: 15px 0 0; font-size: 36px; font-weight: 500; line-height: 1.05; letter-spacing: -.05em; }
@@ -110,7 +116,6 @@ h2 { margin: 0; font-size: clamp(42px, 5vw, 65px); line-height: 1.05; }
 .platform-card:hover { background: var(--panel); }
 .platform-card > span:first-child { display: block; color: #71685d; font-size: 8px; }
 .platform-card strong { display: block; margin-top: 29px; font-size: 16px; font-weight: 500; }
-.platform-card .arrow { position: absolute; top: 17px; right: 19px; color: var(--gold); font-size: 15px; }
 .site-footer { min-height: 130px; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 28px 7.3%; border-top: 1px solid var(--line); }
 .site-footer p { margin: 0; color: #554d43; font-size: 11px; line-height: 1.6; }
 .site-footer p span, .site-footer small { color: #71685d; }
@@ -156,6 +161,8 @@ h2 { margin: 0; font-size: clamp(42px, 5vw, 65px); line-height: 1.05; }
   .sound-heading, .connect-top { align-items: flex-start; flex-direction: column; gap: 20px; }
   .genre-cloud { gap: 8px; margin: 35px 0 48px; }
   .genre { padding: 9px 10px; font-size: 8px; }
+  .genre-controls { margin-top: 27px; }
+  .genre-count { margin-top: -34px; }
   .commission-card { grid-template-columns: 1fr; gap: 18px; padding: 28px 24px; }
   .commission-card h3 { font-size: 32px; }
   .button-light { grid-column: 1; }
